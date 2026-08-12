@@ -15,4 +15,4 @@ for a vehicle-finance NBFC in India.
 | [auto-finance-edp-datavault](https://github.com/emudamah0906/auto-finance-edp-datavault) | Data Vault 2.0 on Snowflake, raw vault through to star-schema marts |
 | [Payments-lakehouse-on-GCP](https://github.com/emudamah0906/Payments-lakehouse-on-GCP) | Batch and streaming ingest into BigQuery |
 
-📍 Toronto, ON · [LinkedIn](https://linkedin.com/in/maheshemu0906)
+📍 Toronto, ON · [LinkedIn](https://linkedin.com/in/emudamah1996)

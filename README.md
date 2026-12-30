@@ -1,7 +1,8 @@
 # Mahesh Emudapuram | Data Engineer, Toronto
 
-Data engineer with 6+ years building data pipelines, warehouses and SQL reporting.
-Four of those years were at a vehicle-finance lender, on credit-risk, collections and regulatory reporting.
+Data engineer with 6+ years building data pipelines, warehouses and SQL reporting in insurance, lending and manufacturing.
+Currently on contract with a Canadian P&C insurer, working with Snowflake, dbt and Azure on claims-paid reporting for finance.
+Before that, four years at a vehicle-finance lender on credit-risk, collections and regulatory reporting.
 
 **Open to data engineering roles in Toronto/GTA or remote in Canada.**
 
